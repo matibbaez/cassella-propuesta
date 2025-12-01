@@ -136,7 +136,132 @@ import FAQItem from '../components/FAQItem.astro';
         </div>
     </section>
 
-    <section class="py-24 bg-brand-dark relative overflow-hidden">
+    <section class="py-24 bg-brand-dark relative overflow-hidden border-y border-white/10">
+        
+        <div class="absolute inset-0 opacity-10 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-violet-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="flex flex-col md:flex-row gap-16 items-center">
+                
+                <div class="md:w-1/2 space-y-8">
+                    <div>
+                        <span class="text-brand-accent font-bold tracking-widest text-xs uppercase mb-2 block">Nuestra Diferencia</span>
+                        <h2 class="text-3xl md:text-5xl font-serif font-bold text-white leading-tight">
+                            Más que abogadas,<br> somos su equipo.
+                        </h2>
+                    </div>
+                    <p class="text-violet-200 text-lg leading-relaxed font-light">
+                        Rompemos con el molde del estudio jurídico tradicional y distante. Creemos en una defensa moderna, donde usted entiende cada paso del proceso.
+                    </p>
+                    
+                    <div class="space-y-6 pt-4">
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-accent text-xl shadow-inner border border-white/5">
+                                🚀
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Agilidad Digital</h4>
+                                <p class="text-slate-400 text-sm">Trámites 100% online y seguimiento por WhatsApp. Sin burocracia innecesaria.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-accent text-xl shadow-inner border border-white/5">
+                                🤝
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Empatía Real</h4>
+                                <p class="text-slate-400 text-sm">Hablamos su idioma. Explicaciones claras y contención en momentos difíciles.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-4">
+                            <div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center text-brand-accent text-xl shadow-inner border border-white/5">
+                                ⚖️
+                            </div>
+                            <div>
+                                <h4 class="text-white font-bold text-lg">Estrategia de Élite</h4>
+                                <p class="text-slate-400 text-sm">Conocimiento profundo de la ley aplicado para obtener el máximo beneficio posible.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:w-1/2 relative">
+                    <div class="relative rounded-2xl overflow-hidden border border-white/10 shadow-2xl transform md:rotate-3 hover:rotate-0 transition-all duration-700 group">
+                        <div class="absolute inset-0 bg-brand-dark/40 group-hover:bg-transparent transition-colors z-10"></div>
+                        <img 
+                            src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=1470&auto=format&fit=crop" 
+                            alt="Firma de Documentos" 
+                            class="w-full h-full object-cover"
+                        />
+                        <div class="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur p-4 rounded-xl z-20 shadow-lg border-l-4 border-brand-accent">
+                            <p class="text-brand-dark font-serif italic text-sm">
+                                "La tecnología nos permite estar más cerca de nuestros clientes que nunca."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-slate-50 relative overflow-hidden">
+        <div class="container mx-auto px-6 relative z-10">
+            
+            <div class="text-center mb-20">
+                <h2 class="text-3xl md:text-4xl font-serif text-slate-900 font-bold mb-4">
+                    El camino hacia la solución
+                </h2>
+                <p class="text-slate-500 text-lg max-w-2xl mx-auto">
+                    Simplificamos la burocracia legal. Resolvemos su caso en 3 pasos claros.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 relative">
+                
+                <div class="hidden md:block absolute top-12 left-0 w-full h-0.5 bg-gradient-to-r from-violet-200 via-fuchsia-200 to-violet-200 -z-10"></div>
+
+                <div class="relative group text-center">
+                    <div class="w-24 h-24 mx-auto bg-white rounded-full border-4 border-violet-100 flex items-center justify-center text-3xl shadow-lg mb-6 group-hover:scale-110 group-hover:border-violet-500 transition-all duration-500 z-10 relative">
+                        💬
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-violet-600 text-white rounded-full flex items-center justify-center text-sm font-bold shadow-md">1</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Consulta Virtual</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed px-4">
+                        Nos cuenta su caso por WhatsApp. Evaluamos la viabilidad de su reclamo sin que tenga que moverse de su casa.
+                    </p>
+                </div>
+
+                <div class="relative group text-center">
+                    <div class="w-24 h-24 mx-auto bg-white rounded-full border-4 border-fuchsia-100 flex items-center justify-center text-3xl shadow-lg mb-6 group-hover:scale-110 group-hover:border-fuchsia-500 transition-all duration-500 z-10 relative">
+                        📝
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-fuchsia-600 text-white rounded-full flex items-center justify-center text-sm font-bold shadow-md">2</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Estrategia</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed px-4">
+                        Diseñamos el plan de acción y recolectamos la documentación. Le explicamos los tiempos y costos con total transparencia.
+                    </p>
+                </div>
+
+                <div class="relative group text-center">
+                    <div class="w-24 h-24 mx-auto bg-white rounded-full border-4 border-indigo-100 flex items-center justify-center text-3xl shadow-lg mb-6 group-hover:scale-110 group-hover:border-indigo-500 transition-all duration-500 z-10 relative">
+                        ⚖️
+                        <div class="absolute -top-2 -right-2 w-8 h-8 bg-indigo-600 text-white rounded-full flex items-center justify-center text-sm font-bold shadow-md">3</div>
+                    </div>
+                    <h3 class="text-xl font-bold text-slate-900 mb-3">Resolución</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed px-4">
+                        Iniciamos el reclamo (Judicial o Administrativo) y lo mantenemos informado hasta obtener el resultado favorable.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="reseñas" class="py-24 bg-brand-dark relative overflow-hidden">
         
         <div class="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full blur-[80px] translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
 
@@ -210,7 +335,7 @@ import FAQItem from '../components/FAQItem.astro';
         </div>
     </section>
 
-    <section class="py-24 bg-slate-50 relative overflow-hidden">
+    <!-- <section class="py-24 bg-slate-50 relative overflow-hidden">
         <div class="container mx-auto px-6 relative z-10">
             
             <div class="text-center mb-20">
@@ -257,6 +382,46 @@ import FAQItem from '../components/FAQItem.astro';
                     <p class="text-slate-600 text-sm leading-relaxed px-4">
                         Iniciamos el reclamo (Judicial o Administrativo) y lo mantenemos informado hasta obtener el resultado favorable.
                     </p>
+                </div>
+
+            </div>
+        </div>
+    </section> -->
+
+    <section class="py-20 bg-white relative">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                
+                <div class="lg:w-1/2 space-y-6 text-center lg:text-left">
+                    <span class="text-accent font-bold tracking-widest text-xs uppercase block">Estamos Cerca</span>
+                    <h2 class="text-3xl md:text-4xl font-serif text-slate-800 font-bold">
+                        Tu abogada de confianza <br> en Villa del Parque.
+                    </h2>
+                    <p class="text-slate-500 text-lg leading-relaxed">
+                        Nuestras oficinas están ubicadas estratégicamente sobre calle Cuenca, en el corazón del barrio. Fácil acceso y atención puntual con turno previo.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
+                        <a href="#" target="_blank" class="flex items-center justify-center gap-2 px-6 py-3 bg-slate-100 text-slate-700 font-bold rounded-full hover:bg-slate-200 transition-all">
+                            <svg class="w-5 h-5 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                            Ver en Mapa
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:w-1/2 relative">
+                    <div class="aspect-video rounded-2xl overflow-hidden shadow-2xl border-4 border-white relative group">
+                        <img 
+                            src="https://images.unsplash.com/photo-1524813686514-a57563d77965?q=80&w=1000&auto=format&fit=crop" 
+                            alt="Ubicación Villa del Parque" 
+                            class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity duration-500"
+                        />
+                        <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                            <span class="relative flex h-8 w-8">
+                              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
+                              <span class="relative inline-flex rounded-full h-8 w-8 bg-accent border-4 border-white shadow-lg"></span>
+                            </span>
+                        </div>
+                    </div>
                 </div>
 
             </div>
