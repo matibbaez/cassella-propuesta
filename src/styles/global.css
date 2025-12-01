@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Lato", sans-serif;
+  --font-serif: "Merriweather", serif;
+
+  /* PALETA CASSELLA (Empatía y Defensa) */
+  --color-brand-dark: #334155; /* Slate 700 - Azul Grisáceo Fuerte */
+  --color-brand-primary: #475569; /* Slate 600 */
+  
+  --color-accent: #e17055; /* Terracota Suave (Calidez) */
+  --color-accent-hover: #d63031; 
+  
+  --color-bg-light: #f8fafc; /* Slate 50 */
+}
